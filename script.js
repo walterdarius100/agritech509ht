@@ -4,7 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', function initAgriTechSite() {
   const CONFIG = {
-    whatsappNumber: '50900000000',
+    whatsappNumber: '+50936960292',
     carouselDelay: 5000
   };
 
